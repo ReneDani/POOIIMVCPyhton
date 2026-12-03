@@ -1,0 +1,5 @@
+1,Ramo de rosas,18.00,10
+2,Girasoles,12.00,8
+3,Orquídea en maceta,25.00,5
+4,Ramo de Tulipanes,20.00,40
+5,Ramor de rosas en forma de spiderman,25.00,15

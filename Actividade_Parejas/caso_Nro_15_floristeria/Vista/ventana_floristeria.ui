@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>820</width><height>720</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>TEC Azuay - Floristería Las Flores (MVC)</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="columna">
+    <property name="spacing"><number>14</number></property>
+    <property name="leftMargin"><number>24</number></property>
+    <property name="topMargin"><number>18</number></property>
+    <property name="rightMargin"><number>24</number></property>
+    <property name="bottomMargin"><number>18</number></property>
+    <item>
+     <layout class="QHBoxLayout" name="cabecera">
+      <property name="spacing"><number>16</number></property>
+      <item>
+       <widget class="QLabel" name="label_5"><property name="text"><string/></property></widget>
+      </item>
+      <item>
+       <layout class="QVBoxLayout" name="titulos">
+        <property name="spacing"><number>2</number></property>
+        <item>
+         <widget class="QLabel" name="label">
+          <property name="text"><string>Floristería Las Flores</string></property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_subtitulo">
+          <property name="text"><string>Gestione el inventario de arreglos florales y los pedidos a domicilio</string></property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <spacer name="espacio">
+        <property name="orientation"><enum>Qt::Orientation::Horizontal</enum></property>
+        <property name="sizeHint" stdset="0"><size><width>20</width><height>20</height></size></property>
+       </spacer>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QFrame" name="tarjeta">
+      <layout class="QFormLayout" name="formLayout">
+       <property name="horizontalSpacing"><number>16</number></property>
+       <property name="verticalSpacing"><number>12</number></property>
+       <property name="leftMargin"><number>20</number></property>
+       <property name="topMargin"><number>18</number></property>
+       <property name="rightMargin"><number>20</number></property>
+       <property name="bottomMargin"><number>18</number></property>
+       <item row="0" column="0"><widget class="QLabel" name="lbl_nom"><property name="text"><string>Nombre del arreglo:</string></property></widget></item>
+       <item row="0" column="1"><widget class="QLineEdit" name="txt_nombre"/></item>
+       <item row="1" column="0"><widget class="QLabel" name="lbl_pre"><property name="text"><string>Precio ($):</string></property></widget></item>
+       <item row="1" column="1"><widget class="QLineEdit" name="txt_precio"/></item>
+       <item row="2" column="0"><widget class="QLabel" name="lbl_stk"><property name="text"><string>Stock inicial:</string></property></widget></item>
+       <item row="2" column="1"><widget class="QLineEdit" name="txt_stock"/></item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="botones">
+      <property name="spacing"><number>12</number></property>
+      <item><widget class="QLineEdit" name="txt_buscar"/></item>
+      <item><widget class="QPushButton" name="btn_buscar"><property name="text"><string>Buscar</string></property></widget></item>
+      <item><widget class="QPushButton" name="btn_todos"><property name="text"><string>Ver todos</string></property></widget></item>
+      <item>
+       <spacer name="espacio2">
+        <property name="orientation"><enum>Qt::Orientation::Horizontal</enum></property>
+        <property name="sizeHint" stdset="0"><size><width>20</width><height>20</height></size></property>
+       </spacer>
+      </item>
+      <item><widget class="QPushButton" name="pushButton"><property name="text"><string>Limpiar</string></property></widget></item>
+      <item><widget class="QPushButton" name="pushButton_2"><property name="text"><string>Guardar arreglo</string></property></widget></item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QLabel" name="lbl_tabla">
+      <property name="text"><string>Arreglos registrados (seleccione una fila para realizar un pedido)</string></property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QTableWidget" name="tabla">
+      <column><property name="text"><string>Código</string></property></column>
+      <column><property name="text"><string>Nombre</string></property></column>
+      <column><property name="text"><string>Precio ($)</string></property></column>
+      <column><property name="text"><string>Stock</string></property></column>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="acciones_tabla">
+      <property name="spacing"><number>10</number></property>
+      <item><widget class="QLabel" name="lbl_cant"><property name="text"><string>Cantidad:</string></property></widget></item>
+      <item><widget class="QLineEdit" name="txt_cantidad"/></item>
+      <item><widget class="QCheckBox" name="chk_domicilio"><property name="text"><string>Entrega a domicilio (+$3.00)</string></property></widget></item>
+      <item><widget class="QPushButton" name="btn_pedir"><property name="text"><string>Registrar pedido</string></property></widget></item>
+      <item>
+       <spacer name="espacio4">
+        <property name="orientation"><enum>Qt::Orientation::Horizontal</enum></property>
+        <property name="sizeHint" stdset="0"><size><width>20</width><height>20</height></size></property>
+       </spacer>
+      </item>
+      <item><widget class="QPushButton" name="btn_reporte"><property name="text"><string>Reporte general</string></property></widget></item>
+      <item><widget class="QPushButton" name="btn_eliminar"><property name="text"><string>Anular pedido</string></property></widget></item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QTableWidget" name="tabla_pedidos">
+      <column><property name="text"><string>N.º</string></property></column>
+      <column><property name="text"><string>Cód. Arreglo</string></property></column>
+      <column><property name="text"><string>Cantidad</string></property></column>
+      <column><property name="text"><string>Domicilio</string></property></column>
+      <column><property name="text"><string>Total ($)</string></property></column>
+      <column><property name="text"><string>Fecha</string></property></column>
+      <column><property name="text"><string>Estado</string></property></column>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
